@@ -3,7 +3,7 @@
    ========================================================= */
 const CONFIG = {
   // Your public contact email (shown on the page and used as form fallback).
-  email: "simon@simonsays.ch",
+  email: "simon@simonsayslearngerman.ch",
 
   // Form backend. Create a free form at https://formspree.io (or Web3Forms, Getform…)
   // and paste the endpoint here, e.g. "https://formspree.io/f/abcdwxyz".
