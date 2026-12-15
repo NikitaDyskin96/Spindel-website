@@ -77,6 +77,6 @@ The domain `www.simonsays.ch` is already set in:
 - `sitemap.xml`
 - `CNAME`
 
-The contact email `hello@example.com` in `js/main.js` and `index.html` is still a placeholder.
+The contact email is `simon@simonsays.ch` (set in `js/main.js` and `index.html`).
 
 Fonts are loaded from Google Fonts, so an internet connection is needed to see them.
