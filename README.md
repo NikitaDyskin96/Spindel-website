@@ -51,7 +51,7 @@ The site is static, so it deploys directly to GitHub Pages.
 
 ### 2. Connect a Hostpoint domain
 
-1. In **Settings → Pages → Custom domain**, enter your domain (for example `www.yourdomain.ch`) and **Save**. GitHub adds a `CNAME` file to the repo. Pull it, or create a `CNAME` file in the repo root containing just the domain.
+1. In **Settings → Pages → Custom domain**, enter your domain (`www.simonsays.ch`) and **Save**. The repo already contains the matching `CNAME` file.
 2. In the Hostpoint control panel, open **Domains → (your domain) → DNS** and add these records:
 
    | Type  | Name  | Value                                  |
@@ -66,14 +66,17 @@ The site is static, so it deploys directly to GitHub Pages.
 3. Wait for DNS to propagate (minutes to a few hours). GitHub then shows a green check next to the domain.
 4. Tick **Enforce HTTPS** in the Pages settings once it's available. GitHub issues the certificate automatically.
 
-If you set the custom domain to `www.yourdomain.ch`, GitHub redirects the bare domain to it automatically.
+If you set the custom domain to `www.simonsays.ch`, GitHub redirects the bare domain to it automatically.
 
 ### 3. Before going live
 
-Replace the placeholder domain `www.example.com` in:
+The domain `www.simonsays.ch` is already set in:
 
 - `index.html` (canonical and alternate-language links)
 - `robots.txt` (sitemap URL)
 - `sitemap.xml`
+- `CNAME`
+
+The contact email `hello@example.com` in `js/main.js` and `index.html` is still a placeholder.
 
 Fonts are loaded from Google Fonts, so an internet connection is needed to see them.
