@@ -8,7 +8,7 @@ const CONFIG = {
   // Form backend. Create a free form at https://formspree.io (or Web3Forms, Getform…)
   // and paste the endpoint here, e.g. "https://formspree.io/f/abcdwxyz".
   // If left empty, the form opens the visitor's email app with the message pre-filled.
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/xwlbbgva",
 
 };
 
